@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="project.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <nav>
+        <div class="logos">
+            <div class="logo">
+                <span>AY</span>
+            </div>
+
+            <div class="name">
+                <p>Amit Yadav</p>
+                <p1>Frontend Developer </p1>
+            </div>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">🏠︎ Home</a></li>
+            <li><a href="about.html" class="active">📋 About</a></li>
+            <li><a href="skills.html" class="active">🎓 Skills</a></li>
+            <li><a href="project.html" class="active">👨🏻‍💻 Projects</a></li>
+            <li><a href="#" class="active">✆ Contact</a></li>
+        </ul>
+        <!-- Button -->
+        <!-- <button class="btn">
+            <i class="ri-send-plane-fill"></i>
+            Let's Talk
+        </button> -->
+         <button id="menu">☰</button>
+    </nav>
+
+    <main>
+        <section class="projects-section" id="projects">
+
+            <!-- Section Heading -->
+            <div class="projects-heading">
+
+                <span class="projects-badge">
+                    📁 My Work
+                </span>
+
+                <h2>
+                    My <span>Projects</span>
+                </h2>
+
+                <div class="heading-line"></div>
+
+                <p>
+                    Here are some of my featured projects that showcase
+                    my skills, creativity and passion for web development.
+                </p>
+
+            </div>
+
+
+            <!-- Project Categories
+            <div class="project-filters">
+
+                <button class="filter active">
+                    ▦ All Projects
+                </button>
+
+                <button class="filter">
+                    🌐 Web Development
+                </button>
+
+                <button class="filter">
+                    &lt;/&gt; Frontend
+                </button>
+
+                <button class="filter">
+                    ▣ Clone
+                </button>
+
+                <button class="filter">
+                    ••• Other
+                </button>
+
+            </div> -->
+            <div class="project-filters">
+
+                <input type="radio" name="filter" id="all-projects" checked>
+                <label for="all-projects" class="filter">
+                    ▦ All Projects
+                </label>
+
+                <input type="radio" name="filter" id="web-development">
+                <label for="web-development" class="filter">
+                    🌐 Web Development
+                </label>
+
+                <input type="radio" name="filter" id="frontend">
+                <label for="frontend" class="filter">
+                    &lt;/&gt; Frontend
+                </label>
+
+                <input type="radio" name="filter" id="clone">
+                <label for="clone" class="filter">
+                    ▣ Clone
+                </label>
+
+                <input type="radio" name="filter" id="other">
+                <label for="other" class="filter">
+                    ••• Other
+                </label>
+
+            </div>
+
+
+            <!-- Projects -->
+            <div class="projects-grid">
+
+
+                <!-- Project 1 -->
+                <div class="project-card">
+
+                    <div class="project-image">
+                        <img src="sayri.PNG" alt="Shayari ka Sansar">
+                    </div>
+
+                    <div class="project-content">
+
+                        <span class="project-category">
+                            Web Development
+                        </span>
+
+                        <h3>
+                            Shayari ka Sansar
+                        </h3>
+
+                        <p>
+                            A beautiful website where users can read,
+                            explore and share different types of Shayari.
+                        </p>
+
+                        <div class="tech-list">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                        <div class="project-links">
+
+                            <a href="https://yadavamityadav988-glitch.github.io/Shayari-website/" class="live-btn">
+                                🔗 Live Demo
+                            </a>
+
+                            <a href="#" class="code-btn">
+                                &lt;/&gt; Code
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Project 2 -->
+                <div class="project-card">
+
+                    <div class="project-image">
+                        <img src="mylove.png" alt="MyLove Website">
+                    </div>
+
+                    <div class="project-content">
+
+                        <span class="project-category">
+                            Web Development
+                        </span>
+
+                        <h3>
+                            MyLove
+                        </h3>
+
+                        <p>
+                            A personalized interactive website designed to create memorable wishes with photos,
+                            messages, music and QR code features.
+                            The project is currently under development,
+                            with more features and UI improvements coming soon.
+                        </p>
+
+                        <div class="tech-list">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                        <div class="project-links">
+
+                            <a href="#" class="live-btn">
+                                🔗 Live Demo
+                            </a>
+
+                            <a href="#" class="code-btn">
+                                &lt;/&gt; Code
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Project 3 -->
+                <div class="project-card">
+
+                    <div class="project-image">
+                        <img src="clone.PNG" alt="Flipkart Clone">
+                    </div>
+
+                    <div class="project-content">
+
+                        <span class="project-category">
+                            Clone
+                        </span>
+
+                        <h3>
+                            Flipkart Clone
+                        </h3>
+
+                        <p>
+                            A responsive e-commerce website inspired by
+                            Flipkart with product cards and modern UI.
+                        </p>
+
+                        <div class="tech-list">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <!-- <span>JavaScript</span> -->
+                        </div>
+
+                        <div class="project-links">
+
+                            <a href="https://yadavamityadav988-glitch.github.io/Flipkartclone/" class="live-btn">
+                                🔗 Live Demo
+                            </a>
+
+                            <a href="#" class="code-btn">
+                                &lt;/&gt; Code
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    v
+                </div>
+
+
+
+                <!-- Project 4 -->
+                <div class="project-card">
+
+                    <div class="project-image">
+                        <img src="logins.PNG" alt="Login Page">
+                    </div>
+
+                    <div class="project-content">
+
+                        <span class="project-category">
+                            Frontend
+                        </span>
+
+                        <h3>
+                            Login Page
+                        </h3>
+
+                        <p>
+                            A clean and responsive login page designed
+                            with a simple and modern user interface.
+                        </p>
+
+                        <div class="tech-list">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                        <div class="project-links">
+
+                            <a href="https://yadavamityadav988-glitch.github.io/Login-page/" class="live-btn">
+                                🔗 Live Demo
+                            </a>
+
+                            <a href="#" class="code-btn">
+                                &lt;/&gt; Code
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Project 5 -->
+                <div class="project-card">
+
+                    <div class="project-image">
+                        <img src="portfolio.PNG" alt="Portfolio Website">
+                    </div>
+
+                    <div class="project-content">
+
+                        <span class="project-category">
+                            Frontend
+                        </span>
+
+                        <h3>
+                            Portfolio Website
+                        </h3>
+
+                        <p>
+                            My personal portfolio website created to
+                            showcase my skills, projects and experience.
+                        </p>
+
+                        <div class="tech-list">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                        </div>
+
+                        <div class="project-links">
+
+                            <a href="https://yadavamityadav988-glitch.github.io/My-portfolio/" class="live-btn">
+                                🔗 Live Demo
+                            </a>
+
+                            <a href="#" class="code-btn">
+                                &lt;/&gt; Code
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Overview -->
+                <div class="overview-card">
+
+                    <h3>
+                        📊 Projects Overview
+                    </h3>
+
+                    <div class="overview-items">
+
+                        <div class="overview-item">
+                            <span>💻</span>
+                            <strong>5+</strong>
+                            <p>Projects</p>
+                        </div>
+
+                        <div class="overview-item">
+                            <span>⏱️</span>
+                            <strong>100+</strong>
+                            <p>Hours</p>
+                        </div>
+
+                        <div class="overview-item">
+                            <span>🚀</span>
+                            <strong>100%</strong>
+                            <p>Passion</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+    </main>
+
+</body>
+
+</html>
